@@ -7,6 +7,14 @@
   box-sizing: border-box;
 }
 
+@font-face {
+  font-family: "TAY Birdie";
+  src: url("fonts/TAYBirdieRegular.woff2") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* remove default spacing */
 /* force styling of type through styling, rather than elements */
 
@@ -28,17 +36,27 @@ body {
     min-height: 100vh;
     width: 100%;
     background-color: white;
+    font-family: "TAY Birdie", Arial, sans-serif;
    
 }
 
 
 
+img.hero-logo-image
+{
+  width: 10rem;
+  height: auto;
+  margin: 2rem 0rem 1rem 0rem;
+}
 
 
+h1, h2, h3 {
+  font-family: "TAY Birdie", Georgia, serif;
+}
 
 h1.hero-text {
   font-size: 2.7rem;
-  font-family: 'Inter', sans-serif;
+ font-family: "TAY Birdie", Arial, sans-serif;
   color: white;
   font-weight: 700;
   text-align: center;
@@ -47,7 +65,7 @@ h1.hero-text {
 
 h1.hero-text.food-truck {
   font-size: 2.7rem;
-  font-family: 'Inter', sans-serif;
+ font-family: "TAY Birdie", Arial, sans-serif;
   color: white;
   font-weight: 700;
   text-align: center;
@@ -56,7 +74,7 @@ h1.hero-text.food-truck {
 
 h1.hero-text.thin {
   font-size: 2rem;
-  font-family: 'Inter', sans-serif;
+font-family: "TAY Birdie", Arial, sans-serif;
   color: white;
   font-weight: 300;
   text-align: center;
@@ -65,7 +83,7 @@ h1.hero-text.thin {
 
 h2.hero-text {
   font-size: 1.25rem;
-  font-family: 'Inter', sans-serif;
+font-family: "TAY Birdie", Arial, sans-serif;
   color: white;
   font-weight: 300;
   text-align: center;
@@ -74,8 +92,8 @@ h2.hero-text {
 
 h3.hero-text {
   font-size: 1.25rem;
-  font-family: 'Inter', sans-serif;
-  color: white;
+font-family: "TAY Birdie", Arial, sans-serif;  
+color: white;
   font-weight: 900;
   text-align: left;
   margin:1.5rem 1rem 0 1rem;
@@ -84,7 +102,7 @@ h3.hero-text {
 
 h3.location-text {
   font-size: 1.5rem;
-  font-family: 'Inter', sans-serif;
+font-family: "TAY Birdie", Arial, sans-serif;
   color: white;
   font-weight: 300;
   text-align: center;
@@ -192,7 +210,7 @@ h2.hero-text.left {
 .hero-button { 
   margin: 2rem 0 4rem 0rem;
   padding: 0.75rem 1.5rem;
-  background-color: #AE4740;
+  background-color: #683629;
   color: white;
   border: none;
   border-radius: 25px;
