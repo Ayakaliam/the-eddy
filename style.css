@@ -108,7 +108,7 @@ font-family: "TAY Birdie", Arial, sans-serif;
   text-align: center;
   margin:1rem 1rem 2rem 1rem;
   text-decoration: underline;
-  text-underline-offset: .65rem;
+  text-underline-offset: .5rem;
   text-decoration-thickness: 3px;
 
 }
